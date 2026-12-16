@@ -132,7 +132,7 @@ h2{font:500 1.65rem/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 1.5rem;pad
     <section id="formacao"><h2>Formação</h2><div id="lista-formacao"></div></section>
     <section id="experiencia"><h2>Experiência</h2><div id="lista-experiencia"></div></section>
     <section id="extras"><h2>Prêmios e extensão</h2><div id="lista-extras"></div></section>
-    <noscript><p>Ative o JavaScript para ver o conteúdo desta página ou acesse o <a href="http://lattes.cnpq.br/7307419289279486">currículo Lattes</a>.</p></noscript>
+    <noscript><p>Ative o JavaScript para ver o conteúdo desta página ou acesse o <a href="http://lattes.cnpq.br/7307419289279486" target="_blank" rel="noopener noreferrer">currículo Lattes</a>.</p></noscript>
   </main>
 </div>
 
@@ -259,8 +259,8 @@ const DADOS = {
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const $ = id => document.getElementById(id);
 const cada = (arr, fn) => (arr || []).map(fn).join("");
-const externo = u => /^https?:/.test(u) && !u.includes(location.hostname) ? ' class="ext" rel="noopener"' : "";
-const links = ls => ls && ls.length ? `<div class="links">${cada(ls, l => `<a href="${esc(l.url)}"${externo(l.url) || ' rel="noopener"'}>${esc(l.rotulo)}</a>`)}</div>` : "";
+const externo = u => /^https?:/.test(u) && !(location.hostname && u.includes(location.hostname)) ? ' class="ext" target="_blank" rel="noopener noreferrer"' : "";
+const links = ls => ls && ls.length ? `<div class="links">${cada(ls, l => `<a href="${esc(l.url)}"${externo(l.url)}>${esc(l.rotulo)}</a>`)}</div>` : "";
 
 document.title = `${DADOS.nome} – Currículo e pesquisas`;
 $("nome").textContent = DADOS.nome;
@@ -284,7 +284,7 @@ $("lista-publicacoes").innerHTML = cada(DADOS.publicacoes, p => `
   <article class="item">
     <div class="quando">${esc(p.ano)}</div>
     <div>
-      <h3>${p.url ? `<a href="${esc(p.url)}" rel="noopener">${esc(p.titulo)}</a>` : esc(p.titulo)}</h3>
+      <h3>${p.url ? `<a href="${esc(p.url)}"${externo(p.url)}>${esc(p.titulo)}</a>` : esc(p.titulo)}</h3>
       <p class="meta">${esc(p.detalhe)}</p>
     </div>
   </article>`);
