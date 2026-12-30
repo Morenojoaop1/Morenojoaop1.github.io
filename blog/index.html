@@ -1,0 +1,24 @@
+---
+layout: base
+title: Blog
+description: Textos sobre Educação Matemática, robótica educacional, tecnologias digitais e formação de professores.
+permalink: /blog/
+---
+<div class="pagina">
+  <h1>Blog</h1>
+  <p class="sub">Textos sobre Educação Matemática, robótica educacional, tecnologias digitais e formação de professores.</p>
+  {% if site.posts.size == 0 %}
+    <p class="sub">Os primeiros textos chegam em breve.</p>
+  {% else %}
+  <ul class="lista-posts">
+    {% for post in site.posts %}
+    <li>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d/%m/%Y" }}</time>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p>{{ post.description | default: post.excerpt | strip_html | strip | truncatewords: 40 }}</p>
+      {% if post.tags.size > 0 %}<ul class="tags">{% for t in post.tags %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</div>

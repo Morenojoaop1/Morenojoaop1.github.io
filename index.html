@@ -1,118 +1,17 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>João Paulo Santos Moreno – Currículo e pesquisas</title>
-<meta name="description" content="Currículo e pesquisas recentes de João Paulo Santos Moreno: Educação Matemática, robótica educacional, educação digital e sociedade digital.">
-<meta name="theme-color" content="#FAFBFC">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#FAFBFC; --ink:#18232E; --muted:#5B6B79; --line:#DCE2E8; --accent:#1B4F9C; --soft:#EEF3F9;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0E141A;--ink:#E4EAF0;--muted:#98A7B4;--line:#25313C;--accent:#8DB6F2;--soft:#15202B}
-}
-:root[data-theme="dark"]{--bg:#0E141A;--ink:#E4EAF0;--muted:#98A7B4;--line:#25313C;--accent:#8DB6F2;--soft:#15202B}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
-
-.wrap{max-width:1120px;margin:0 auto;padding:4rem 2rem 6rem;display:grid;grid-template-columns:272px minmax(0,1fr);gap:5rem}
-aside{position:sticky;top:4rem;align-self:start}
-h1{font:500 2.4rem/1.1 var(--serif);letter-spacing:-.015em;margin:0 0 .9rem}
-h1::before{content:"";display:block;width:2.5rem;height:3px;background:var(--accent);margin-bottom:1.1rem}
-.role{color:var(--muted);font-size:.98rem;line-height:1.55;margin:0 0 1.5rem}
-
-#contatos{list-style:none;margin:0 0 1.75rem;padding:0;display:grid;gap:.45rem;font-size:.93rem}
-#contatos a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
-#contatos a:hover{border-color:var(--accent)}
-.ext::after{content:" ↗";font-size:.8em;opacity:.7}
-
-nav{display:grid;gap:.1rem;font-size:.93rem;margin-bottom:1.75rem}
-nav a{color:var(--muted);text-decoration:none;padding:.3rem 0 .3rem .9rem;border-left:2px solid var(--line);transition:color .15s,border-color .15s}
-nav a:hover{color:var(--ink)}
-nav a[aria-current="true"]{color:var(--ink);border-left-color:var(--accent);font-weight:500}
-
-.acoes{display:flex;gap:.5rem;flex-wrap:wrap}
-.acoes button{background:none;border:1px solid var(--line);color:var(--muted);padding:.4rem .85rem;border-radius:6px;font:inherit;font-size:.84rem;cursor:pointer;transition:color .15s,border-color .15s}
-.acoes button:hover{color:var(--ink);border-color:var(--muted)}
-
-section{margin-bottom:4rem}
-h2{font:500 1.65rem/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 1.5rem;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
-.lead p{font:400 1.2rem/1.65 var(--serif);max-width:62ch;margin:0 0 1rem}
-.lead p:first-child{color:var(--ink)}
-.lead p+p{color:var(--muted)}
-
-.item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:1.75rem;padding:1.35rem 0;border-bottom:1px solid var(--line)}
-.item:first-child{padding-top:0}
-.item:last-child{border-bottom:0;padding-bottom:0}
-.quando{color:var(--muted);font-size:.88rem;font-variant-numeric:tabular-nums;padding-top:.3rem}
-.item h3{font:500 1.2rem/1.38 var(--serif);margin:0 0 .35rem}
-.item h3 a{color:var(--ink);text-decoration-color:var(--line)}
-.item h3 a:hover{color:var(--accent);text-decoration-color:var(--accent)}
-.item p{margin:0 0 .65rem;font-size:.96rem;max-width:66ch}
-.meta{color:var(--muted)}
-.status{color:var(--ink);font-size:.88rem;font-weight:500;display:flex;align-items:baseline;gap:.5rem}
-.status::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent);transform:translateY(-1px)}
-
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.25rem 0 .8rem;padding:0;list-style:none}
-.tags li{border:1px solid var(--line);color:var(--muted);font-size:.78rem;padding:.05rem .55rem;border-radius:4px}
-.links{display:flex;flex-wrap:wrap;gap:1.25rem;font-size:.9rem;font-weight:500}
-
-/* linha do tempo nas pesquisas */
-.linha .item{border-bottom:0;padding:0 0 2.25rem}
-.linha .item:last-child{padding-bottom:0}
-.linha .corpo{position:relative;padding-left:1.75rem;border-left:1px solid var(--line)}
-.linha .corpo::before{content:"";position:absolute;left:-5px;top:.55rem;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
-.linha .item:first-child .corpo::before{background:var(--accent)}
-.linha .quando{text-align:right}
-
-@media (max-width:860px){
-  .wrap{grid-template-columns:1fr;gap:2.5rem;padding:2.5rem 1.25rem 4rem}
-  aside{position:static}
-  h1{font-size:2.05rem}
-  nav{display:flex;gap:.25rem 1.1rem;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.7rem 0;margin-bottom:1.25rem}
-  nav a{border:0;padding:.15rem 0}
-  nav a[aria-current="true"]{color:var(--accent)}
-  .item{grid-template-columns:1fr;gap:.2rem}
-  .quando,.linha .quando{text-align:left;padding-top:0}
-  .linha .corpo{padding-left:1.25rem}
-  .lead p{font-size:1.1rem}
-}
-@media print{
-  :root{--bg:#fff;--ink:#000;--muted:#333;--line:#bbb;--accent:#000}
-  nav,.acoes,.ext::after{display:none}
-  body{font-size:10.5pt;line-height:1.5}
-  .wrap{display:block;padding:0;max-width:none}
-  aside{position:static;margin-bottom:1.5rem}
-  h1::before{display:none}
-  section{margin-bottom:1.5rem;break-inside:auto}
-  h2{break-after:avoid}
-  .item{break-inside:avoid;padding:.6rem 0}
-  .linha .corpo{border-left-color:#bbb}
-  .linha .corpo::before{display:none}
-  .tags{display:none}
-  a{color:#000;text-decoration:none}
-}
-</style>
-</head>
-<body>
+---
+layout: base
+title: Currículo
+description: Currículo e pesquisas recentes de João Paulo Santos Moreno: Educação Matemática, robótica educacional, educação digital e sociedade digital.
+---
+{% assign c = site.data.curriculo %}
 <div class="wrap">
   <aside>
-    <h1 id="nome"></h1>
-    <p class="role" id="cargo"></p>
-    <ul id="contatos"></ul>
-    <nav aria-label="Seções">
+    <h1>{{ c.nome | escape }}</h1>
+    <p class="role">{{ c.cargo | escape }}</p>
+    <ul id="contatos">
+      {% for x in c.contatos %}<li><a href="{{ x.url }}"{% if x.url contains 'http' %} class="ext" target="_blank" rel="noopener noreferrer"{% endif %}>{{ x.rotulo | escape }}</a></li>{% endfor %}
+    </ul>
+    <nav class="secoes" aria-label="Seções do currículo">
       <a href="#sobre">Sobre</a>
       <a href="#pesquisas">Pesquisas recentes</a>
       <a href="#publicacoes">Publicações</a>
@@ -120,215 +19,44 @@ h2{font:500 1.65rem/1.2 var(--serif);letter-spacing:-.01em;margin:0 0 1.5rem;pad
       <a href="#experiencia">Experiência</a>
       <a href="#extras">Prêmios e extensão</a>
     </nav>
-    <div class="acoes">
-      <button id="tema" type="button">Alternar tema</button>
-      <button id="pdf" type="button">Salvar em PDF</button>
-    </div>
+    <div class="acoes"><button id="pdf" type="button">Salvar em PDF</button></div>
   </aside>
   <main>
-    <section id="sobre"><h2>Sobre</h2><div class="lead" id="sobre-txt"></div></section>
-    <section id="pesquisas"><h2>Pesquisas recentes</h2><div class="linha" id="lista-pesquisas"></div></section>
-    <section id="publicacoes"><h2>Publicações</h2><div id="lista-publicacoes"></div></section>
-    <section id="formacao"><h2>Formação</h2><div id="lista-formacao"></div></section>
-    <section id="experiencia"><h2>Experiência</h2><div id="lista-experiencia"></div></section>
-    <section id="extras"><h2>Prêmios e extensão</h2><div id="lista-extras"></div></section>
-    <noscript><p>Ative o JavaScript para ver o conteúdo desta página ou acesse o <a href="http://lattes.cnpq.br/7307419289279486" target="_blank" rel="noopener noreferrer">currículo Lattes</a>.</p></noscript>
+    <section id="sobre"><h2>Sobre</h2>
+      <div class="lead">{% for p in c.sobre %}<p>{{ p | escape }}</p>{% endfor %}</div>
+    </section>
+
+    <section id="pesquisas"><h2>Pesquisas recentes</h2>
+      <div class="linha">
+      {% for p in c.pesquisas %}
+        <article class="item">
+          <div class="quando">{{ p.periodo | escape }}</div>
+          <div class="corpo">
+            <h3>{{ p.titulo | escape }}</h3>
+            <p class="status">{{ p.status | escape }}</p>
+            <p>{{ p.resumo | escape }}</p>
+            {% if p.tags.size > 0 %}<ul class="tags">{% for t in p.tags %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% endif %}
+            {% if p.links.size > 0 %}<div class="links">{% for l in p.links %}<a href="{{ l.url }}" class="ext" target="_blank" rel="noopener noreferrer">{{ l.rotulo | escape }}</a>{% endfor %}</div>{% endif %}
+          </div>
+        </article>
+      {% endfor %}
+      </div>
+    </section>
+
+    <section id="publicacoes"><h2>Publicações</h2>
+      {% for p in c.publicacoes %}
+        <article class="item">
+          <div class="quando">{{ p.ano | escape }}</div>
+          <div>
+            <h3>{% if p.url and p.url != "" %}<a href="{{ p.url }}" class="ext" target="_blank" rel="noopener noreferrer">{{ p.titulo | escape }}</a>{% else %}{{ p.titulo | escape }}{% endif %}</h3>
+            <p class="meta">{{ p.detalhe | escape }}</p>
+          </div>
+        </article>
+      {% endfor %}
+    </section>
+
+    <section id="formacao"><h2>Formação</h2>{% include simples.html lista=c.formacao %}</section>
+    <section id="experiencia"><h2>Experiência</h2>{% include simples.html lista=c.experiencia %}</section>
+    <section id="extras"><h2>Prêmios e extensão</h2>{% include simples.html lista=c.extras %}</section>
   </main>
 </div>
-
-<script>
-/* ============================================================
-   EDITE APENAS ESTE BLOCO. Para adicionar uma pesquisa nova,
-   copie um item de "pesquisas" e cole no TOPO da lista.
-   ============================================================ */
-const DADOS = {
-      nome: "João Paulo Santos Moreno",
-      cargo: "Licenciado em Matemática (UESB). Especializando em Educação Digital. Pesquisador do GAIPEM/UESB.",
-      contatos: [
-        { rotulo: "Currículo Lattes", url: "http://lattes.cnpq.br/7307419289279486" },
-        { rotulo: "ORCID 0009-0001-0344-9044", url: "https://orcid.org/0009-0001-0344-9044" }
-      ],
-      sobre: [
-        "Sou graduado em Licenciatura em Matemática pela Universidade Estadual do Sudoeste da Bahia (UESB) e especializando em Educação Digital e em Educação, Políticas Públicas e Sociedade, pela Faculdade Anhanguera.",
-        "Integro o Grupo de Articulação, Investigação e Pesquisa em Educação Matemática (GAIPEM/UESB), em colaboração com a UESC e a UFMG, e fui bolsista do PIBID. Pesquiso o raciocínio lógico-matemático nos anos iniciais do Ensino Fundamental, a robótica educacional, a gamificação e as tecnologias digitais no ensino, a formação de professores e os impactos sociopolíticos de dados e big techs na Educação Básica."
-      ],
-      pesquisas: [
-        {
-          periodo: "2026",
-          titulo: "Redes de poder, dados e matemática: um comentário sobre a influência das big techs na Educação Básica",
-          status: "Apresentado no III Evento Integrado PROCIEMA (Menção Honrosa)",
-          resumo: "Comunicação apresentada no evento “Redes da vida: como tudo está conectado”, do Programa em Ensino de Ciências e Matemática (PROCIEMA/UESB). Discute a influência das big techs na Educação Básica a partir das relações entre poder, dados e matemática.",
-          tags: ["big techs", "dados", "Educação Básica", "sociedade digital"],
-          links: [{ rotulo: "Resumo expandido (PDF)", url: "https://anais2.uesb.br/index.php/eiprociema/article/download/8126/6576/30705" }]
-        },
-        {
-          periodo: "2025",
-          titulo: "Robótica educacional nos anos iniciais do Ensino Fundamental: uma análise dos impactos no desenvolvimento do raciocínio lógico-matemático",
-          status: "Trabalho de conclusão de curso, UESB",
-          resumo: "Pesquisa de graduação orientada por Jonson Ney Dias da Silva. Analisa os impactos da robótica educacional no desenvolvimento do raciocínio lógico-matemático de crianças dos anos iniciais. A pesquisa foi tema de reportagem em 2026: “Robótica educacional pode tornar o ensino da Matemática mais atrativo, aponta pesquisa da Uesb”.",
-          tags: ["robótica educacional", "raciocínio lógico-matemático", "anos iniciais"],
-          links: [
-            { rotulo: "TCC (PDF)", url: "https://www2.uesb.br/curso/matematica/matematicavca2/wp-content/uploads/2026/01/TCC_Joao_Paulo_Santos_Moreno_assinado_assinado_assinado.pdf" }
-          ]
-        },
-        {
-          periodo: "2025",
-          titulo: "Robótica na formação de professores de Matemática: análise a partir de oficina com Arduino",
-          status: "Publicado nos anais da VII Semana de Matemática da UESB",
-          resumo: "Estudo sobre robótica educacional com licenciandos em Matemática da UESB. Analisa a oficina de seis semanas “Arduino do Zero ao Herói”, em que se montou e programou o jogo Genius no TinkerCAD, e os projetos apresentados no II Seminário PIBID e RP, ligados à Residência Pedagógica. Coautoria de J. V. S. Moreno, J. N. D. Silva e A. O. Andrade.",
-          tags: ["Arduino", "formação de professores", "Residência Pedagógica"],
-          links: [
-            { rotulo: "Trabalho nos anais", url: "https://anais2.uesb.br/index.php/semat/article/view/10294" },
-            { rotulo: "PDF", url: "https://anais2.uesb.br/index.php/semat/article/view/10294/8609" }
-          ]
-        },
-        {
-          periodo: "2025",
-          titulo: "Física quântica e gamificação: uma proposta com o jogo digital Minecraft",
-          status: "Resumo expandido publicado",
-          resumo: "Proposta de ensino que usa o jogo digital Minecraft para trabalhar conceitos de física quântica. Publicado nos anais do II Evento Integrado PROCIEMA, em coautoria com J. V. S. Moreno.",
-          tags: ["gamificação", "Minecraft", "física quântica"],
-          links: [{ rotulo: "Trabalho nos anais (PDF)", url: "https://anais2.uesb.br/index.php/eiprociema/article/download/1122/3252/9766" }]
-        },
-        {
-          periodo: "2023",
-          titulo: "O ensino de lógica e o trabalho com o jogo digital Minecraft",
-          status: "Resumo expandido publicado e apresentado",
-          resumo: "Trabalho sobre o ensino de lógica com Minecraft, apresentado no III Seminário da Rede de Educação Matemática do Nordeste (REM-NE), em Ilhéus. Coautoria de K. T. M. Malheiros e J. N. D. Silva.",
-          tags: ["lógica", "Minecraft", "tecnologias digitais"],
-          links: [{ rotulo: "Anais do III Seminário REM-NE", url: "https://gpemec.com.br/anais-iii-seminario-rem-ne/" }]
-        },
-        {
-          periodo: "2023",
-          titulo: "O trabalho com Arduino com licenciandos em Matemática",
-          status: "Apresentado em seminário",
-          resumo: "Apresentação sobre atividades com Arduino na formação de licenciandos em Matemática, em coautoria com J. N. D. Silva.",
-          tags: ["Arduino", "licenciatura em Matemática"],
-          links: [] // Anais não localizados online
-        },
-        {
-          periodo: "2022",
-          titulo: "O jogo digital Minecraft em uma sala de aula de Geometria",
-          status: "Resumo publicado e apresentado",
-          resumo: "Relato do uso de Minecraft em uma sala de aula de Geometria, apresentado no I Evento Integrado PROCIEMA e no 1º Evento Integrado Educação, Ciência e Sociedade. Coautoria de J. N. D. Silva.",
-          tags: ["Minecraft", "Geometria"],
-          links: [
-            { rotulo: "Resumo nos anais (PDF)", url: "https://anais2.uesb.br/index.php/eiprociema/article/download/3466/3351/9938" },
-            { rotulo: "Página do artigo nos anais", url: "https://anais2.uesb.br/index.php/eiprociema/article/view/3466" }
-          ]
-        }
-      ],
-      publicacoes: [
-        {
-          ano: "2025",
-          titulo: "Robótica na formação de professores de Matemática: análise a partir de oficina com Arduino",
-          detalhe: "MORENO, J. P. S.; MORENO, J. V. S.; SILVA, J. N. D.; ANDRADE, A. O. In: VII Semana de Matemática da UESB. Anais da Semana de Matemática da UESB, v. 1, p. 103, 2025.",
-          url: "https://anais2.uesb.br/index.php/semat/article/view/10294"
-        },
-        {
-          ano: "2025",
-          titulo: "Física quântica e gamificação: uma proposta com o jogo digital Minecraft",
-          detalhe: "MORENO, J. P. S.; MORENO, J. V. S. In: II Evento Integrado PROCIEMA. Anais. Vitória da Conquista: UESB, 2025. v. 2, p. 262-270.",
-          url: "https://anais2.uesb.br/index.php/eiprociema/article/download/1122/3252/9766"
-        },
-        {
-          ano: "2023",
-          titulo: "O ensino de lógica e o trabalho com o jogo digital Minecraft",
-          detalhe: "MORENO, J. P. S.; MALHEIROS, K. T. M.; SILVA, J. N. D. In: III Seminário da Rede de Educação Matemática do Nordeste (REM-NE). Anais. Ilhéus, 2023.",
-          url: "https://gpemec.com.br/anais-iii-seminario-rem-ne/"
-        },
-        {
-          ano: "2022",
-          titulo: "O jogo digital Minecraft em uma sala de aula de Geometria",
-          detalhe: "MORENO, J. P. S.; SILVA, J. N. D. In: I Evento Integrado PROCIEMA. Anais. Vitória da Conquista: UESB, 2022. v. 1, p. 25.",
-          url: "https://anais2.uesb.br/index.php/eiprociema/article/download/3466/3351/9938"
-        }
-      ],
-      // ... restante permanece igual (formacao, experiencia, extras)
-  formacao: [
-    { periodo: "2026", titulo: "Especialização em Educação, Políticas Públicas e Sociedade (em andamento)", detalhe: "Anhanguera. 360 h." },
-    { periodo: "2026", titulo: "Especialização em Educação Digital", detalhe: "Anhanguera. 360 h." },
-    { periodo: "2019 – 2025", titulo: "Licenciatura em Matemática", detalhe: "Universidade Estadual do Sudoeste da Bahia (UESB). Orientador: Jonson Ney Dias da Silva." },
-    { periodo: "2016 – 2018", titulo: "Ensino Médio", detalhe: "SESI Bahia." }
-  ],
-  experiencia: [
-    { periodo: "2023 – atual", titulo: "Colaborador no GAIPEM", detalhe: "Grupo de Articulação, Investigação e Pesquisa em Educação Matemática (UESB), em colaboração com UESC e UFMG." },
-    { periodo: "2020 – 2022", titulo: "Bolsista do PIBID", detalhe: "Programa Institucional de Bolsas de Iniciação à Docência, UESB. 720 h." }
-  ],
-  extras: [
-    { periodo: "2026", titulo: "Menção Honrosa", detalhe: "III Evento Integrado PROCIEMA – Redes da vida: como tudo está conectado (UESB)." },
-    { periodo: "2026", titulo: "Entrevista na mídia", detalhe: "“Robótica educacional pode tornar o ensino da Matemática mais atrativo, aponta pesquisa da Uesb”." },
-    { periodo: "2022", titulo: "Curso: Introdução ao Xadrez – noções básicas", detalhe: "Curso de extensão de curta duração, com D. S. Andrade e B. S. Vieira." },
-    { periodo: "2021", titulo: "Oficina: Gamificação e lógica no Ensino Médio", detalhe: "Curso de extensão de curta duração." },
-    { periodo: "Idiomas", titulo: "Português e inglês", detalhe: "Compreensão, fala, leitura e escrita em nível avançado." }
-  ]
-};
-/* ============================================================ */
-
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const $ = id => document.getElementById(id);
-const cada = (arr, fn) => (arr || []).map(fn).join("");
-const externo = u => /^https?:/.test(u) && !(location.hostname && u.includes(location.hostname)) ? ' class="ext" target="_blank" rel="noopener noreferrer"' : "";
-const links = ls => ls && ls.length ? `<div class="links">${cada(ls, l => `<a href="${esc(l.url)}"${externo(l.url)}>${esc(l.rotulo)}</a>`)}</div>` : "";
-
-document.title = `${DADOS.nome} – Currículo e pesquisas`;
-$("nome").textContent = DADOS.nome;
-$("cargo").textContent = DADOS.cargo;
-$("contatos").innerHTML = cada(DADOS.contatos, c => `<li><a href="${esc(c.url)}"${externo(c.url)}>${esc(c.rotulo)}</a></li>`);
-$("sobre-txt").innerHTML = cada(DADOS.sobre, p => `<p>${esc(p)}</p>`);
-
-$("lista-pesquisas").innerHTML = cada(DADOS.pesquisas, p => `
-  <article class="item">
-    <div class="quando">${esc(p.periodo)}</div>
-    <div class="corpo">
-      <h3>${esc(p.titulo)}</h3>
-      <p class="status">${esc(p.status)}</p>
-      <p>${esc(p.resumo)}</p>
-      <ul class="tags">${cada(p.tags, t => `<li>${esc(t)}</li>`)}</ul>
-      ${links(p.links)}
-    </div>
-  </article>`);
-
-$("lista-publicacoes").innerHTML = cada(DADOS.publicacoes, p => `
-  <article class="item">
-    <div class="quando">${esc(p.ano)}</div>
-    <div>
-      <h3>${p.url ? `<a href="${esc(p.url)}"${externo(p.url)}>${esc(p.titulo)}</a>` : esc(p.titulo)}</h3>
-      <p class="meta">${esc(p.detalhe)}</p>
-    </div>
-  </article>`);
-
-const simples = (id, arr) => $(id).innerHTML = cada(arr, e => `
-  <article class="item">
-    <div class="quando">${esc(e.periodo)}</div>
-    <div><h3>${esc(e.titulo)}</h3><p class="meta">${esc(e.detalhe)}</p></div>
-  </article>`);
-simples("lista-formacao", DADOS.formacao);
-simples("lista-experiencia", DADOS.experiencia);
-simples("lista-extras", DADOS.extras);
-
-/* tema (lembra a escolha, se o navegador permitir) */
-const raiz = document.documentElement;
-try { const t = localStorage.getItem("tema"); if (t) raiz.dataset.theme = t; } catch (e) {}
-$("tema").addEventListener("click", () => {
-  const escuro = raiz.dataset.theme ? raiz.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  raiz.dataset.theme = escuro ? "light" : "dark";
-  try { localStorage.setItem("tema", raiz.dataset.theme); } catch (e) {}
-});
-$("pdf").addEventListener("click", () => window.print());
-
-/* destaca no menu a seção que está na tela */
-const menu = [...document.querySelectorAll("nav a")];
-const secoes = menu.map(a => document.querySelector(a.getAttribute("href")));
-const marcar = id => menu.forEach(a => a.setAttribute("aria-current", a.getAttribute("href") === "#" + id ? "true" : "false"));
-if ("IntersectionObserver" in window) {
-  const obs = new IntersectionObserver(es => {
-    const vis = es.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-    if (vis) marcar(vis.target.id);
-  }, { rootMargin: "-15% 0px -70% 0px" });
-  secoes.forEach(s => s && obs.observe(s));
-}
-marcar("sobre");
-</script>
-</body>
-</html>
