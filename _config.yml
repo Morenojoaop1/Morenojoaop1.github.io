@@ -4,9 +4,7 @@ lang: pt-BR
 timezone: America/Bahia
 author: João Paulo Santos Moreno
 
-# TROQUE "seu-usuario" pelo seu usuário do GitHub. Mantenha baseurl vazio
-# se o repositório se chamar seu-usuario.github.io
-url: "https://seu-usuario.github.io"
+url: "https://morenojoaop1.github.io"
 baseurl: ""
 
 markdown: kramdown

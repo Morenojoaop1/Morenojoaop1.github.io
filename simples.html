@@ -1,0 +1,6 @@
+{% for e in include.lista %}
+  <article class="item">
+    <div class="quando">{{ e.periodo | escape }}</div>
+    <div><h3>{{ e.titulo | escape }}</h3><p class="meta">{{ e.detalhe | escape }}</p></div>
+  </article>
+{% endfor %}
