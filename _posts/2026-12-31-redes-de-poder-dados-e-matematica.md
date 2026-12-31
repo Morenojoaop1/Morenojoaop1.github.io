@@ -6,7 +6,7 @@ tags: [educação digital, big techs, plataformização, colonialismo de dados, 
 math: false
 ---
 
-Trabalho apresentado no **III Evento Integrado PROCIEMA — Redes da Vida, como tudo está conectado** (Eixo Temático 6: Estudos e Pesquisas em Matemática), por João Paulo Santos Moreno, Licenciado em Matemática pela Universidade Estadual do Sudoeste da Bahia (UESB).
+Trabalho apresentado no **III Evento Integrado PROCIEMA — Redes da Vida, como tudo está conectado** (Eixo Temático 6: Estudos e Pesquisas em Matemática), por João Paulo Santos Moreno, Licenciado em Matemática pela Universidade Estadual do Sudoeste da Bahia (UESB). Publicado nos [Anais do evento](https://anais2.uesb.br/index.php/eiprociema); a versão original do artigo pode ser [baixada em PDF](https://anais2.uesb.br/index.php/eiprociema/article/view/8126).
 
 ## Resumo
 
